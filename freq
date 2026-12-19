@@ -1,0 +1,13 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+  string s;
+  cin>>s;
+  vector<int> cnt(128,0);
+  int ans=0;
+  for(char ch:s){
+    ans+=cnt[ch-'a'];
+    cnt[ch-'a']++;
+  }
+  cout<<ans<<endl;
+}
